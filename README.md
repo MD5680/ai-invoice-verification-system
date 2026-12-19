@@ -152,13 +152,9 @@ On Windows, configure its executable path in the environment file.
 Create a `.env` file in the project root:
 
 ```env
-GEMINI_API_KEY=your_gemini_api_key
+GEMINI_API_KEY=""
 TESSERACT_CMD=C:\Program Files\Tesseract-OCR\tesseract.exe
 ```
-
-Replace the API key placeholder with your own Gemini API key.
-
-**Security:** Never upload your `.env` file or API key to GitHub.
 
 ### 7. Run the application
 
